@@ -71,8 +71,8 @@ struct PaywallView: View {
                                 .padding(.horizontal, 24)
 
                             HStack(spacing: 16) {
-                                Link("Terms of Use", destination: URL(string: "https://shimondeitel.github.io/cool-apps-legal/assay/terms.html")!)
-                                Link("Privacy Policy", destination: URL(string: "https://shimondeitel.github.io/cool-apps-legal/assay/privacy.html")!)
+                                Link("Terms of Use", destination: URL(string: "https://shimondeitel.github.io/assay-site/terms.html")!)
+                                Link("Privacy Policy", destination: URL(string: "https://shimondeitel.github.io/assay-site/privacy.html")!)
                             }
                             .font(.caption2.weight(.medium))
                             .foregroundStyle(ASTheme.gold)

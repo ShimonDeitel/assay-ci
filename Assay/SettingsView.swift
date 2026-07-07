@@ -145,11 +145,11 @@ struct SettingsView: View {
                     .listRowBackground(ASTheme.surface)
 
                     Section("About") {
-                        Link(destination: URL(string: "https://shimondeitel.github.io/cool-apps-legal/assay/privacy.html")!) {
+                        Link(destination: URL(string: "https://shimondeitel.github.io/assay-site/privacy.html")!) {
                             Label("Privacy Policy", systemImage: "hand.raised.fill")
                                 .foregroundStyle(ASTheme.ink)
                         }
-                        Link(destination: URL(string: "https://shimondeitel.github.io/cool-apps-legal/assay/support.html")!) {
+                        Link(destination: URL(string: "https://shimondeitel.github.io/assay-site/support.html")!) {
                             Label("Support", systemImage: "questionmark.circle")
                                 .foregroundStyle(ASTheme.ink)
                         }
